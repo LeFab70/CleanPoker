@@ -6,10 +6,15 @@
 //
 import Foundation
 
-public struct PokemonResponseDTO: Codable {
-    public let count: Int
-    public let next: String?
-    public let previous: String?
-    public let results: [PokemonDTO]
+struct PokemonResponseDTO: Decodable {
+    let name: String
+    let url: String
+}
+
+public struct PokemonListDTO: Decodable {
+    let count: Int
+    let next: String
+    //let previous: String
+    let results: [PokemonResponseDTO]
 }
 

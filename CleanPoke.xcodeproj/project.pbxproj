@@ -6,19 +6,47 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4A2D0287E554520D9AD78053 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9392D673D3A3D637CCD28EA /* Foundation.framework */; };
+		777663CF1350A09C6844BEDB /* GetAllPokemonUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1382DE0192E30659B42604D5 /* GetAllPokemonUseCaseTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11B5E0542544015DFD30E874 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5DF7887303FB31F002117AF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5DF788E303FB31F002117AF;
+			remoteInfo = CleanPoke;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		1382DE0192E30659B42604D5 /* GetAllPokemonUseCaseTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GetAllPokemonUseCaseTests.swift; path = CleanPokeTests/GetAllPokemonUseCaseTests.swift; sourceTree = "<group>"; };
+		A9392D673D3A3D637CCD28EA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		C92DE00CF4134F6B5748575C /* CleanPokeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CleanPokeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F5DF788F303FB31F002117AF /* CleanPoke.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanPoke.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F5DF7891303FB31F002117AF /* CleanPoke */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = CleanPoke;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		3170CCFAD49A2C0D1E9900A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A2D0287E554520D9AD78053 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F5DF788C303FB31F002117AF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,11 +57,37 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		490D91833EA081C57B7970E2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F3565D8E782BA019A355F763 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7E5FD6BF8E42910D01ECEE35 /* CleanPokeTests */ = {
+			isa = PBXGroup;
+			children = (
+				1382DE0192E30659B42604D5 /* GetAllPokemonUseCaseTests.swift */,
+			);
+			name = CleanPokeTests;
+			sourceTree = "<group>";
+		};
+		F3565D8E782BA019A355F763 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A9392D673D3A3D637CCD28EA /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		F5DF7886303FB31F002117AF = {
 			isa = PBXGroup;
 			children = (
 				F5DF7891303FB31F002117AF /* CleanPoke */,
 				F5DF7890303FB31F002117AF /* Products */,
+				490D91833EA081C57B7970E2 /* Frameworks */,
+				7E5FD6BF8E42910D01ECEE35 /* CleanPokeTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,6 +95,7 @@
 			isa = PBXGroup;
 			children = (
 				F5DF788F303FB31F002117AF /* CleanPoke.app */,
+				C92DE00CF4134F6B5748575C /* CleanPokeTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +103,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		6179D62F11366DEB6FB1435A /* CleanPokeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2F31A188B4B865F9752FF5F /* Build configuration list for PBXNativeTarget "CleanPokeTests" */;
+			buildPhases = (
+				DD640665FD293A893912E302 /* Sources */,
+				3170CCFAD49A2C0D1E9900A9 /* Frameworks */,
+				207BFF10D0B66EC01CFD633B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7290CBE3FD8150BE32FCD799 /* PBXTargetDependency */,
+			);
+			name = CleanPokeTests;
+			productName = CleanPokeTests;
+			productReference = C92DE00CF4134F6B5748575C /* CleanPokeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		F5DF788E303FB31F002117AF /* CleanPoke */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F5DF789A303FB320002117AF /* Build configuration list for PBXNativeTarget "CleanPoke" */;
@@ -64,8 +137,6 @@
 				F5DF7891303FB31F002117AF /* CleanPoke */,
 			);
 			name = CleanPoke;
-			packageProductDependencies = (
-			);
 			productName = CleanPoke;
 			productReference = F5DF788F303FB31F002117AF /* CleanPoke.app */;
 			productType = "com.apple.product-type.application";
@@ -100,11 +171,19 @@
 			projectRoot = "";
 			targets = (
 				F5DF788E303FB31F002117AF /* CleanPoke */,
+				6179D62F11366DEB6FB1435A /* CleanPokeTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		207BFF10D0B66EC01CFD633B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F5DF788D303FB31F002117AF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +194,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		DD640665FD293A893912E302 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				777663CF1350A09C6844BEDB /* GetAllPokemonUseCaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F5DF788B303FB31F002117AF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +211,49 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		7290CBE3FD8150BE32FCD799 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CleanPoke;
+			target = F5DF788E303FB31F002117AF /* CleanPoke */;
+			targetProxy = 11B5E0542544015DFD30E874 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		74FDDFA11CA7EBAB32DDAA97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				PRODUCT_BUNDLE_IDENTIFIER = LeFab.CleanPokeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CleanPoke.app/CleanPoke";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		75123BFA7DE2BC1A9C4F71FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				PRODUCT_BUNDLE_IDENTIFIER = LeFab.CleanPokeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CleanPoke.app/CleanPoke";
+			};
+			name = Debug;
+		};
 		F5DF7898303FB320002117AF /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -313,6 +442,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A2F31A188B4B865F9752FF5F /* Build configuration list for PBXNativeTarget "CleanPokeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74FDDFA11CA7EBAB32DDAA97 /* Release */,
+				75123BFA7DE2BC1A9C4F71FE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		F5DF788A303FB31F002117AF /* Build configuration list for PBXProject "CleanPoke" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
